@@ -1,0 +1,167 @@
+html, body {
+  background-color: #0d0f0f;
+  color: #B3AEA5;
+  font-family: 'Courier New', Courier, monospace;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  border: none;
+}
+
+hr {
+  border: 1px solid #B3AEA5;
+  width: 20%;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-style: italic;
+  font-weight: bold;
+}
+.navigate ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+}
+.navigate a {
+  text-decoration: none;
+  color: #946c6c;
+}
+
+a {
+  color: #946c6c;
+  text-decoration: none;
+}
+a:hover {
+  color: #823e3e;
+}
+
+/* SECTION HIGHLIGHT ANIMATION */
+div:target {
+  animation: highlightFade 1s ease forwards;
+  border-radius: 8px;
+  padding: 10px;
+}
+@keyframes highlightFade {
+  0% {
+    background-color: #4d4949;
+    transform: scale(1.02);
+  }
+  80% {
+    background-color: #353232;
+    transform: scale(1.02);
+  }
+  100% {
+    background-color: transparent;
+    transform: scale(1);
+  }
+}
+
+/* CHORDS */
+.chords {
+  border-radius: 5px;
+  padding: 10px;
+  width: 100px;
+}
+.chord-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.guitar-chords {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 1 170px;
+  max-width: 300px;
+}
+.guitar-chords figcaption {
+  margin-top: 5px;
+  font-size: 0.9em;
+  text-align: center;
+  color: #bda0a0;
+}
+#wywh {
+  padding: 20px;
+}
+
+/* PHOTO GALLERY */
+.photo-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.photo-stamp {
+  flex: 0 1 160px;
+  max-width: 280px;
+}
+
+/* BREAKPOINTS */
+@media (max-width: 1024px) {
+  .guitar-chords {
+    flex: 0 1 150px; /* 3–4 per row */
+  }
+  .photo-stamp {
+    flex: 0 1 130px;
+  }
+}
+
+@media (max-width: 768px) {
+  .guitar-chords {
+    flex: 0 1 130px; /* 2–3 per row */
+  }
+  .photo-stamp {
+    flex: 0 1 110px;
+  }
+  .navigate ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+  }
+  .navigate ul li {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .guitar-chords {
+    flex: 0 1 110px; /* 2 per row */
+  }
+  .photo-stamp {
+    flex: 0 1 90px;
+  }
+}
+
+@media (max-width: 375px) {
+  .guitar-chords {
+    flex: 0 1 90px; /* 1 per row */
+  }
+  .photo-stamp {
+    flex: 0 1 80px;
+  }
+  .navigate ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+  .navigate ul li {
+    flex: 1 1 33%;
+    text-align: center;
+  }
+}
