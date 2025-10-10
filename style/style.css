@@ -96,24 +96,28 @@ div:target {
   color: #bda0a0;
 }
 .tabs {
+  width: 170px;
   height: 150px;
+  object-fit: cover;              /* keeps image ratio without distortion */
   border: 1px solid #B3AEA5;
   border-radius: 10px;
-  padding: 10px;
+  display: block;
 }
 .tabs-gallery {
   display: flex;
   flex-wrap: wrap;
-  gap: 40px;
+  gap: 25px;                      /* moderate spacing */
   justify-content: center;
   align-items: center;
 }
 .tabs-gallery img {
-  flex: 0 1 170px;
-  max-width: 300px;
+  width: 170px;
+  height: 150px;
+  object-fit: cover;
   border: 1px solid #B3AEA5;
   border-radius: 10px;
-  padding: 10px;
+  display: block;
+  padding: 0;                     /* ✅ remove padding inside image box */
 }
 
 #wywh {
