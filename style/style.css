@@ -70,9 +70,10 @@ div:target {
 
 /* CHORDS */
 .chords {
-  border-radius: 5px;
   padding: 10px;
   width: 100px;
+  border: 1px solid #B3AEA5;
+  border-radius: 10px;
 }
 .chord-gallery {
   display: flex;
@@ -93,21 +94,24 @@ div:target {
   text-align: center;
   color: #bda0a0;
 }
+.tabs {
+  width: auto;
+  max-width: 600px;
+  height: 150px;
+  border: 1px solid #B3AEA5;
+  border-radius: 10px;
+  padding: 10px;
+}
+
 #wywh {
   padding: 20px;
 }
+#the-adults-are-talking {
+  padding: 20px;
+}
 
-/* PHOTO GALLERY */
-.photo-gallery {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  justify-content: center;
-}
-.photo-stamp {
-  flex: 0 1 160px;
-  max-width: 280px;
-}
+
+
 
 /* BREAKPOINTS */
 @media (max-width: 1024px) {
